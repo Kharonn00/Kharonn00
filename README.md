@@ -61,14 +61,6 @@ Hey, I'm **Ariel** (`Kharonn00`). I build backend infrastructure, API security t
 ### Live Telemetry
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kharonn00&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=06b6d4" alt="GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com?user=Kharonn00&theme=tokyonight&hide_border=true&background=0d1117&ring=06b6d4&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kharonn00&bg_color=0d1117&color=38bdf8&line=06b6d4&point=ffffff&area=true&area_color=1e3a8a&hide_border=true" alt="Contribution Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0d1117&height=100&section=footer" alt="Footer wave" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kharonn00&show_icons=true&hide_rank=true&hide=stars,issues&count_private=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com?user=Kharonn00&theme=dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&currStreakNum=eaffef&sideNums=eaffef&sideLabels=5dff8a" alt="GitHub Streak" />
 </p>
