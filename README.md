@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:06b6d4&height=210&section=header&text=Ariel%20Espinal&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Backend%20Infrastructure%20%7C%20API%20Security%20%7C%20Async%20Python&descAlignY=62&descSize=18&animation=fadeIn" alt="Ariel Espinal Header Banner" />
+  <img src="./header.svg" alt="Kharonn00 Matrix Header Banner" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://deadhook.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+resilient+backend+systems+%26+API+security+tools;Creator+of+DeadHook+(deadhook.dev);Breaking+frontier+AI+models+before+production+does;10+yrs+IT+%26+ATM+hardware+security+%3D+paranoid+by+design" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=720&lines=Building+resilient+backend+systems+%26+API+security+tools;Creator+of+DeadHook+(deadhook.dev);Breaking+frontier+AI+models+before+production+does;10+yrs+IT+%26+ATM+hardware+security+%3D+paranoid+by+design" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://deadhook.dev"><img src="https://img.shields.io/badge/DeadHook-Live_System-06b6d4?style=for-the-badge&logo=fastapi&logoColor=white" alt="DeadHook" /></a>
-  <a href="https://www.linkedin.com/in/aespi09/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://deadhook.dev"><img src="https://img.shields.io/badge/DeadHook-Live_System-00C853?style=for-the-badge&logo=fastapi&logoColor=white" alt="DeadHook" /></a>
+  <a href="https://www.linkedin.com/in/aespi09/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn" /></a>
 </p>
 
 ---
