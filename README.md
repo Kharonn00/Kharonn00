@@ -23,7 +23,7 @@ Hey, I'm **Ariel** (`Kharonn00`). I build backend infrastructure, API security t
 
 - **Latest Launch:** Built **[DeadHook](https://deadhook.dev)**, an open-source webhook buffer, HMAC verification proxy, fan-out gateway, and dead-letter queue.
 - **AI Red Teaming:** I review Python code and run adversarial tests on frontier AI models to catch logic bugs and security edge cases before deployment.
-- **Security Roots:** Ten years in IT operations, network defense, and physical ATM hardware security made me cautious in the right ways. I design for failure states, replay attacks, rate limits, and uptime from day one.
+- **Security Roots:** Years in IT operations, network defense, and physical ATM hardware security made me cautious in the right ways. I design for failure states, replay attacks, rate limits, and uptime from day one.
 - **Fun Fact:** If an API can drop an event or break under a traffic spike, I will probably build a proxy to stop it.
 
 <br clear="right"/>
