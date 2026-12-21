@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://deadhook.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=720&lines=Building+resilient+backend+systems+%26+API+security+tools;Creator+of+DeadHook+(deadhook.dev);Breaking+frontier+AI+models+before+production+does;10+yrs+IT+%26+ATM+hardware+security+%3D+paranoid+by+design" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=720&lines=Building+resilient+backend+systems+%26+API+security+tools;Creator+of+DeadHook+(deadhook.dev);Breaking+frontier+AI+models+before+production+does;IT+%26+ATM+hardware+security+roots+%3D+paranoid+by+design" alt="Typing SVG" />
   </a>
 </p>
 
